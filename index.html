@@ -1,12 +1,18 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>バロミル — 気圧と頭痛の関係がわかる体調記録アプリ（無料）</title>
-    <meta name="description" content="天気が崩れると頭痛やだるさが出る方へ。バロミルはiPhoneの気圧センサーで気圧変動を自動記録し、あなたの体調パターンを分析。完全無料・広告なし・登録不要のiOSアプリです。">
-    <meta property="og:title" content="バロミル — 気圧と頭痛の関係がわかる体調記録アプリ">
-    <meta property="og:description" content="天気が崩れると頭痛やだるさが出る方へ。気圧変動と体調を記録・分析。完全無料・広告なし。">
+    <!--chrome:alt-->
+    <link rel="canonical" href="https://fukuidinotech.github.io/baromil-app/">
+    <link rel="alternate" hreflang="en" href="https://fukuidinotech.github.io/baromil-app/">
+    <link rel="alternate" hreflang="ja" href="https://fukuidinotech.github.io/baromil-app/ja/">
+    <link rel="alternate" hreflang="x-default" href="https://fukuidinotech.github.io/baromil-app/">
+    <!--/chrome:alt-->
+    <title>Baromil — Air Pressure &amp; Headache Journal for iPhone (Free)</title>
+    <meta name="description" content="Notice the weather affects how you feel? Baromil logs air pressure from your iPhone's barometer next to how you feel, so you can see your own pattern. Free, no ads, no sign-up.">
+    <meta property="og:title" content="Baromil — Air Pressure &amp; Headache Journal">
+    <meta property="og:description" content="Log air pressure next to how you feel and see your own pattern. Free, no ads.">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
     <!-- フォントは fonts/ から自前で配る（Google Fonts から読むと訪問者の IP が Google に渡る。EU で賠償判決あり） -->
@@ -557,17 +563,20 @@
     </style>
 </head>
 <body>
+    <!--chrome:lang-->
+    <p class="lang-switch" style="position:absolute;top:8px;right:16px;margin:0;font-size:12px;z-index:200;"><span aria-current="true">English</span> · <a href="ja/index.html" hreflang="ja" lang="ja">日本語</a></p>
+    <!--/chrome:lang-->
 
     <!-- ナビゲーション -->
     <nav id="nav">
-        <a href="#" class="nav-logo">バロミル</a>
+        <a href="#" class="nav-logo">Baromil</a>
         <ul class="nav-links">
-            <li><a href="#features">機能</a></li>
-            <li><a href="#screenshots">スクリーンショット</a></li>
-            <li><a href="#download">ダウンロード</a></li>
-            <li><a href="terms.html">利用規約</a></li>
-            <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
-            <li><a href="contact.html">お問い合わせ</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#screenshots">Screenshots</a></li>
+            <li><a href="#download">Download</a></li>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="privacy-policy.html">Privacy</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
     </nav>
 
@@ -575,25 +584,25 @@
     <section class="hero">
         <div class="hero-inner">
             <div class="hero-text">
-                <div class="hero-badge">完全無料・広告なし・登録不要</div>
-                <h1><span>その頭痛、気圧のせいかも。</span><br>記録してわかる、あなたの体調パターン。</h1>
+                <div class="hero-badge">Free · No ads · No sign-up</div>
+                <h1><span>Does the weather affect how you feel?</span><br>Log it and see your own pattern.</h1>
                 <p class="hero-description">
-                    雨の前に体調が崩れやすい、季節の変わり目がつらい——<br>
-                    そんな「なんとなく」の不調を、気圧データと一緒に記録。<br>
-                    続けるうちに、自分だけの体調パターンが見えてきます。
+                    Feeling off before it rains, or when the seasons change?<br>
+                    Log those days alongside air pressure data.<br>
+                    Over time, your own pattern starts to show.
                 </p>
-                <p style="font-size: 12px; color: var(--text-light); margin-bottom: 24px; opacity: 0; animation: fadeUp 0.6s ease 0.25s forwards;">※本アプリは医療機器ではありません。表示内容は参考情報です。</p>
+                <p style="font-size: 12px; color: var(--text-light); margin-bottom: 24px; opacity: 0; animation: fadeUp 0.6s ease 0.25s forwards;">* This app is not a medical device. Information shown is for reference only.</p>
                 <div class="hero-cta">
-                    <a href="https://apps.apple.com/jp/app/id6761166495" target="_blank" rel="noopener noreferrer">
-                        <img src="images/badges/app-store-ja-jp.svg" alt="App Storeからダウンロード" class="app-store-badge">
+                    <a href="https://apps.apple.com/app/id6761166495" target="_blank" rel="noopener noreferrer">
+                        <img src="images/badges/app-store-en-us.svg" alt="Download on the App Store" class="app-store-badge">
                     </a>
-                    <span class="hero-free">無料ですぐ始められます（iOS 17以降）</span>
+                    <span class="hero-free">Free to start (iOS 17 or later)</span>
                 </div>
             </div>
             <div class="hero-phone">
                 <div class="hero-phone-frame">
                     <div class="hero-phone-screen">
-                        <img src="images/home_weather_forecast.jpeg" alt="バロミル ホーム画面">
+                        <img src="images/home_weather_forecast.jpeg" alt="Baromil home screen">
                     </div>
                 </div>
             </div>
@@ -604,38 +613,38 @@
     <section class="features" id="features">
         <div class="section-header fade-in">
             <div class="section-label">Features</div>
-            <h2 class="section-title">気圧と体調の関係を知るための機能</h2>
+            <h2 class="section-title">Everything you need to see how pressure and how you feel line up</h2>
         </div>
         <div class="features-grid">
             <div class="feature-card fade-in">
                 <div class="feature-icon sage">✏️</div>
-                <h3>かんたん体調記録</h3>
-                <p>体調をワンタップで記録。頭痛・めまい・だるさなど12の症状や服薬メモも残せます。</p>
+                <h3>Quick logging</h3>
+                <p>Log how you feel in one tap. Add any of 12 symptoms, such as headache, dizziness, or fatigue, and note medication.</p>
             </div>
             <div class="feature-card fade-in">
                 <div class="feature-icon rose">📊</div>
-                <h3>リアルタイム気圧計測</h3>
-                <p>iPhoneの気圧センサーから、今いる場所の気圧をピンポイントで計測します。</p>
+                <h3>Live air pressure</h3>
+                <p>Reads air pressure right where you are from your iPhone's built-in barometer.</p>
             </div>
             <div class="feature-card fade-in">
                 <div class="feature-icon sage">🤖</div>
-                <h3>AI記録まとめ</h3>
-                <p>記録を続けると、AIがあなたの体調パターンをわかりやすく要約。処理はすべて端末内で完結し、データは外に出ません。Apple Intelligence に対応した iPhone で使えます。</p>
+                <h3>AI summary</h3>
+                <p>As your records grow, AI sums up your patterns in plain language. All processing happens on your iPhone, and your data never leaves it. Available on iPhones that support Apple Intelligence.</p>
             </div>
             <div class="feature-card fade-in">
                 <div class="feature-icon rose">📈</div>
-                <h3>相関グラフ</h3>
-                <p>気圧の変動と体調を重ねて表示。「気圧が下がった日に頭痛が多い」といった傾向がひと目でわかります。</p>
+                <h3>Pressure &amp; how-you-felt chart</h3>
+                <p>See pressure changes and your entries on one chart, and spot patterns in your own records, like more headaches on days when pressure dropped.</p>
             </div>
             <div class="feature-card fade-in">
                 <div class="feature-icon sage">📅</div>
-                <h3>カレンダー</h3>
-                <p>月別の体調一覧をカレンダーで確認。季節のバナーと天気アイコンで振り返りもかんたん。</p>
+                <h3>Calendar</h3>
+                <p>Review each month at a glance, with a weather icon for every day.</p>
             </div>
             <div class="feature-card fade-in">
                 <div class="feature-icon rose">⌚</div>
-                <h3>ウィジェット</h3>
-                <p>ホーム画面やロック画面で気圧をいつでもチェック。アプリを開いているあいだは、急変化を Dynamic Island でもお知らせ。</p>
+                <h3>Widgets</h3>
+                <p>Check pressure anytime from your Home Screen or Lock Screen. While the app is open, fast changes also show in the Dynamic Island.</p>
             </div>
         </div>
     </section>
@@ -644,28 +653,28 @@
     <section class="screenshots" id="screenshots">
         <div class="section-header fade-in">
             <div class="section-label">Screenshots</div>
-            <h2 class="section-title">シンプルで、やさしいデザイン</h2>
+            <h2 class="section-title">Simple and gentle by design</h2>
         </div>
         <div class="screenshots-scroll">
             <div class="screenshot-item fade-in">
-                <img src="images/home_weather_forecast.jpeg" alt="ホーム画面">
-                <div class="screenshot-caption">ホーム</div>
+                <img src="images/home_weather_forecast.jpeg" alt="Home screen">
+                <div class="screenshot-caption">Home</div>
             </div>
             <div class="screenshot-item fade-in">
-                <img src="images/home_pressure_realtime.jpeg" alt="気圧リアルタイム">
-                <div class="screenshot-caption">気圧 + 天気</div>
+                <img src="images/home_pressure_realtime.jpeg" alt="Live air pressure">
+                <div class="screenshot-caption">Pressure + weather</div>
             </div>
             <div class="screenshot-item fade-in">
-                <img src="images/calendar_monthly.png" alt="カレンダー">
-                <div class="screenshot-caption">カレンダー</div>
+                <img src="images/calendar_monthly.png" alt="Calendar">
+                <div class="screenshot-caption">Calendar</div>
             </div>
             <div class="screenshot-item fade-in">
-                <img src="images/analysis_pattern_ai.jpeg" alt="AI分析">
-                <div class="screenshot-caption">AI分析</div>
+                <img src="images/analysis_pattern_ai.jpeg" alt="AI summary">
+                <div class="screenshot-caption">AI summary</div>
             </div>
             <div class="screenshot-item fade-in">
-                <img src="images/weather_5day_forecast.jpeg" alt="5日間予報">
-                <div class="screenshot-caption">天気予報</div>
+                <img src="images/weather_5day_forecast.jpeg" alt="5-day forecast">
+                <div class="screenshot-caption">Forecast</div>
             </div>
         </div>
     </section>
@@ -673,20 +682,20 @@
     <!-- プライバシー -->
     <section class="privacy-section fade-in">
         <div class="privacy-banner">
-            <h3>あなたのデータは、あなたのもの</h3>
-            <p>バロミルはすべてのデータを端末内に保存します。<br>外部サーバーへの送信は一切ありません。</p>
+            <h3>Your data stays yours</h3>
+            <p>Baromil stores your records on your iPhone.<br>They are never sent to the developer's servers.</p>
             <div class="privacy-points">
                 <div class="privacy-point">
                     <div class="privacy-point-icon">🔒</div>
-                    記録データは端末内のみ
+                    Records stay on your device
                 </div>
                 <div class="privacy-point">
                     <div class="privacy-point-icon">🚫</div>
-                    広告なし
+                    No ads
                 </div>
                 <div class="privacy-point">
                     <div class="privacy-point-icon">📱</div>
-                    登録不要ですぐ使える
+                    No sign-up needed
                 </div>
             </div>
         </div>
@@ -694,11 +703,11 @@
 
     <!-- CTA -->
     <section class="cta-section" id="download">
-        <h2 class="fade-in">「あの日、なぜ調子が悪かったのか」——<br>記録が教えてくれます。</h2>
-        <p class="fade-in">無料・広告なし・登録不要。今日の体調から記録を始めてみませんか？</p>
+        <h2 class="fade-in">"Why did I feel off that day?"<br>Your records can help you see.</h2>
+        <p class="fade-in">Free, no ads, no sign-up. Start with how you feel today.</p>
         <div class="fade-in">
-            <a href="https://apps.apple.com/jp/app/id6761166495" target="_blank" rel="noopener noreferrer">
-                <img src="images/badges/app-store-ja-jp.svg" alt="App Storeからダウンロード" class="app-store-badge">
+            <a href="https://apps.apple.com/app/id6761166495" target="_blank" rel="noopener noreferrer">
+                <img src="images/badges/app-store-en-us.svg" alt="Download on the App Store" class="app-store-badge">
             </a>
         </div>
     </section>
@@ -706,18 +715,18 @@
     <!-- フッター -->
     <footer>
         <div class="footer-inner">
-            <div class="footer-logo">バロミル</div>
+            <div class="footer-logo">Baromil</div>
             <ul class="footer-links">
-                <li><a href="terms.html">利用規約</a></li>
-                <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
-                <li><a href="contact.html">お問い合わせ</a></li>
-                <li><a href="https://apps.apple.com/jp/app/id6761166495" target="_blank" rel="noopener noreferrer">App Store</a></li>
+                <li><a href="terms.html">Terms of Service</a></li>
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="https://apps.apple.com/app/id6761166495" target="_blank" rel="noopener noreferrer">App Store</a></li>
             </ul>
             <div class="footer-copy">&copy; 2026 Toru Fukui</div>
         </div>
         <div class="footer-disclaimer">
-            本アプリは医療機器ではなく、医学的な診断・治療を提供するものではありません。<br>
-            表示される情報は統計的な傾向にもとづく参考情報です。体調に不安がある場合は医師にご相談ください。
+            This app is not a medical device and does not provide medical diagnosis or treatment.<br>
+            Information shown is statistical trends for reference only. If you have health concerns, please consult a doctor.
         </div>
     </footer>
 
