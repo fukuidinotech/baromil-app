@@ -52,14 +52,20 @@ def chrome_alt(lang: str, page: str) -> str:
 
 
 def chrome_lang(lang: str, page: str) -> str:
+    # 右上に固定の切替（選択中は塗り、もう一方はリンク）。トップページはナビの右を空けて重ならないようにする。
+    # 色は直書き（下層ページには CSS 変数が無い）。JS は使わない
+    item = "display:inline-block;padding:5px 14px;border-radius:999px;text-decoration:none;line-height:1.4;"
     links = []
     for other, info in LANGS.items():
         if other == lang:
-            links.append(f'<span aria-current="true">{info["native"]}</span>')
+            links.append(f'<span aria-current="true" style="{item}background:#3A2A26;color:#fff;">{info["native"]}</span>')
         else:
-            links.append(f'<a href="{rel(lang, other, page)}" hreflang="{other}" lang="{other}">{info["native"]}</a>')
-    return ('\n    <p class="lang-switch" style="position:absolute;top:8px;right:16px;margin:0;font-size:12px;z-index:200;">'
-            + " · ".join(links) + "</p>\n    ")
+            links.append(f'<a href="{rel(lang, other, page)}" hreflang="{other}" lang="{other}" style="{item}color:#3A2A26;">{info["native"]}</a>')
+    return ('\n    <style>#nav{padding-right:200px}@media (max-width:768px){#nav{padding-right:20px}}</style>'
+            '\n    <p class="lang-switch" role="navigation" aria-label="Language" style="position:fixed;top:10px;right:16px;margin:0;padding:3px;'
+            'font-size:13px;font-weight:600;font-family:system-ui,-apple-system,sans-serif;background:#fff;border:1px solid #D9C5C0;'
+            'border-radius:999px;box-shadow:0 2px 8px rgba(58,42,38,.12);z-index:200;white-space:nowrap;">'
+            + "".join(links) + "</p>\n    ")
 
 
 def render(text: str, lang: str, page: str) -> str:
