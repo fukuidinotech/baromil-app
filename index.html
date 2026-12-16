@@ -324,6 +324,11 @@
             color: var(--text-mid);
         }
 
+        /* 最後の段が1枚だけになったら中央の列に置く（3列のとき） */
+        .features-grid > .feature-card:last-child:nth-child(3n+1) {
+            grid-column: 2;
+        }
+
         /* ===== スクリーンショット ===== */
         .screenshots {
             background: var(--brand-ultra);
@@ -549,6 +554,10 @@
                 gap: 20px;
             }
 
+            .features-grid > .feature-card:last-child:nth-child(3n+1) {
+                grid-column: auto;
+            }
+
             .screenshots-scroll { gap: 16px; }
             .screenshot-item { width: 180px; }
 
@@ -626,6 +635,11 @@
                 <div class="feature-icon rose">📊</div>
                 <h3>Live air pressure</h3>
                 <p>Reads air pressure right where you are from your iPhone's built-in barometer.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon sage">🔔</div>
+                <h3>Pressure drop alerts the night before</h3>
+                <p>If the forecast shows pressure falling 4 hPa (about 0.12 inHg) or more within 3 hours tomorrow, you get a notification at 8 PM the evening before. Alerts are scheduled from the forecast when you open the app, so they arrive on time even after you close it.</p>
             </div>
             <div class="feature-card fade-in">
                 <div class="feature-icon sage">🤖</div>

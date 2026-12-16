@@ -324,6 +324,11 @@
             color: var(--text-mid);
         }
 
+        /* 最後の段が1枚だけになったら中央の列に置く（3列のとき） */
+        .features-grid > .feature-card:last-child:nth-child(3n+1) {
+            grid-column: 2;
+        }
+
         /* ===== スクリーンショット ===== */
         .screenshots {
             background: var(--brand-ultra);
@@ -549,6 +554,10 @@
                 gap: 20px;
             }
 
+            .features-grid > .feature-card:last-child:nth-child(3n+1) {
+                grid-column: auto;
+            }
+
             .screenshots-scroll { gap: 16px; }
             .screenshot-item { width: 180px; }
 
@@ -626,6 +635,11 @@
                 <div class="feature-icon rose">📊</div>
                 <h3>リアルタイム気圧計測</h3>
                 <p>iPhoneの気圧センサーから、今いる場所の気圧をピンポイントで計測します。</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon sage">🔔</div>
+                <h3>気圧が下がる前の晩にお知らせ</h3>
+                <p>翌日に「3時間で4hPa以上」気圧が下がる予報が出ていると、前日の20時に通知します。通知はアプリを開いたときに予報から予約するので、閉じたあとも予約した時刻に届きます。</p>
             </div>
             <div class="feature-card fade-in">
                 <div class="feature-icon sage">🤖</div>
