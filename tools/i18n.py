@@ -3,7 +3,7 @@
 
 各 HTML は次の2つの目印を持つ。目印のあいだはこのスクリプトが上書きするので、手で書かない。
 
-    <!--chrome:alt-->  ... <!--/chrome:alt-->    canonical / hreflang
+    <!--chrome:alt-->  ... <!--/chrome:alt-->    canonical / hreflang / アイコン
     <!--chrome:lang--> ... <!--/chrome:lang-->   言語切替（JS を使わないただのリンク）
 
 en は repo 直下、ja は ja/（ほかのアプリの LP と同じ形。2026-11-29 に直下を ja から en に替えた）。
@@ -48,6 +48,11 @@ def chrome_alt(lang: str, page: str) -> str:
     for other in LANGS:
         lines.append(f'    <link rel="alternate" hreflang="{other}" href="{url(other, page)}">')
     lines.append(f'    <link rel="alternate" hreflang="x-default" href="{url(DEFAULT, page)}">')
+    # アプリのアイコンから作ったもの。repo 直下に1組だけ置く
+    up = "../" if LANGS[lang]["dir"] else ""
+    lines.append(f'    <link rel="icon" href="{up}favicon.ico" sizes="16x16 32x32 48x48">')
+    lines.append(f'    <link rel="icon" type="image/png" href="{up}favicon.png" sizes="192x192">')
+    lines.append(f'    <link rel="apple-touch-icon" href="{up}apple-touch-icon.png">')
     return "\n" + "\n".join(lines) + "\n    "
 
 
