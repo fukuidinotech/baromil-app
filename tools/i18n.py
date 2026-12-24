@@ -106,6 +106,17 @@ def render(text: str, lang: str, page: str) -> str:
     return text
 
 
+def sitemap() -> str:
+    """Search Console に渡す一覧。URL は各ページの canonical と同じにする（転送ページは入れない）"""
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for lang in LANGS:
+        for page in PAGES:
+            out.append(f"  <url><loc>{url(lang, page)}</loc></url>")
+    out.append("</urlset>")
+    return "\n".join(out) + "\n"
+
+
 def main() -> int:
     check = "--check" in sys.argv
     bad = 0
@@ -125,6 +136,14 @@ def main() -> int:
                 else:
                     path.write_text(new, encoding="utf-8")
                     print(f"書き戻し: {path.relative_to(ROOT)}")
+    sm, want = ROOT / "sitemap.xml", sitemap()
+    if not sm.exists() or sm.read_text(encoding="utf-8") != want:
+        if check:
+            print(f"ずれ: {sm.name}")
+            bad += 1
+        else:
+            sm.write_text(want, encoding="utf-8")
+            print(f"書き戻し: {sm.name}")
     return 1 if (check and bad) else 0
 
 
